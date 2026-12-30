@@ -1,0 +1,48 @@
+Subscription Tracker
+2.1 Overview
+Helps users avoid forgotten recurring payments by tracking all subscriptions (Netflix, Spotify, gym, etc.) in one dashboard.
+
+2.2 Objectives
+Reduce missed payments and overspending.
+
+Monthly active retention > 40% after 30 days.
+
+Monetize via subscription ($1.99/month or $14.99/year).
+
+2.3 User Stories
+As a user, I want to add a subscription with name, cost, billing cycle (monthly/yearly), and next due date.
+
+As a user, I want a calendar view of upcoming charges.
+
+As a user, I want a push notification 3 days before a bill is due.
+
+2.4 Functional Requirements
+Dashboard: total monthly spend, next upcoming 5 bills.
+
+Category tags: entertainment, fitness, productivity, etc.
+
+Export data to CSV (for budgeting).
+
+Free tier: max 3 subscriptions, no notifications.
+
+Pro tier: unlimited subscriptions, notifications, CSV export, cloud backup.
+
+2.5 Non‑Functional Requirements
+Support for 50+ currencies (symbols and manual exchange rate).
+
+Notifications work even when app is killed (use WorkManager).
+
+Secure local storage (AndroidX Security Crypto).
+
+2.6 Tech Stack
+Kotlin + Room Database
+
+WorkManager for notifications
+
+Firebase Remote Config for pricing experiments
+
+2.7 Monetization
+In‑app subscription (Google Play Billing)
+
+7‑day free trial for Pro
+

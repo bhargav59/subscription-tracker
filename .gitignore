@@ -1,0 +1,27 @@
+# build output
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+.idea/
+local.properties
+gradle.zip
+
+# dependencies / env
+.venv/
+venv/
+.env
+.env.*
+
+# OS junk
+.DS_Store
+Thumbs.db
